@@ -37,3 +37,4 @@ venv/
 !sitemap.xml
 !favicon.svg
 !sample.json
+!google*.html
